@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Arquivos gerados
+output/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
